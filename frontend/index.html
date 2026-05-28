@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+  <main class="container">
+    <section class="weather-card">
+      <h1 class="title">Weather App</h1>
+      <button id="theme-toggle">🌙</button>
+      <div class="search-box">
+        <input type="text" id="city-input" placeholder="Digite uma cidade...">
+        <button id="search-btn">Buscar</button>
+      </div>
+
+      <div class="weather-info">
+        <div id="loading" class="hidden">
+          <div class="loader"></div>
+          <p>Buscando clima...</p>
+        </div>
+        <div id="error-message" class="hidden">
+          <p>Cidade não encontrada!</p>
+        </div>
+        <div id="weather-content">
+          <h2 id="city-name">Uberlândia</h2>
+          <img id="weather-icon" src="" alt="icone clima">
+          <p id="temperature">25°C</p>
+          <p id="description">Céu limpo</p>
+          <div class="details">
+            <div class="detail-card">
+              <span>Umidade</span>
+              <p id="humidity">
+                80%
+              </p>
+            </div>
+            <div class="detail-card">
+              <span>Vento</span>
+              <p id="wind">10 km/h</p>
+            </div>
+          </div>
+          <div class="forecast-container">
+            <h3>Próximos dias</h3>
+            <div id="forecast"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="toast"></div>
+  <script src="./js/script.js"></script>
+</body>
+
+</html>
