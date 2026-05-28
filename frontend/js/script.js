@@ -34,7 +34,9 @@ async function getWeather(city) {
     loading.classList.remove("hidden");
     weatherContent.classList.add("hidden");
     errorMessage.classList.add("hidden");
-    const response = await fetch(`http://localhost:5000/weather/${city}`);
+    const response = await fetch(
+      `https://weather-app-fullstack-7iqm.onrender.com/weather/${city}`,
+    );
     if (!response.ok) {
       throw new Error("Cidade não encontrada");
     }
@@ -82,7 +84,7 @@ function getUserLocation() {
           const lat = position.coords.latitude;
           const lon = position.coords.longitude;
           const response = await fetch(
-            `http://localhost:5000/location?lat=${lat}&lon=${lon}`,
+            `https://weather-app-fullstack-7iqm.onrender.com/location?lat=${lat}&lon=${lon}`,
           );
           const data = await response.json();
           if (data.length > 0) {
